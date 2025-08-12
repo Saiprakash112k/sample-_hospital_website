@@ -27,3 +27,18 @@ interceptForms('form');
 // Current year in footer
 const yearEl = document.getElementById('year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+// Back-to-top button
+const backToTopBtn = document.getElementById('backToTop');
+if (backToTopBtn){
+  window.addEventListener('scroll', () => {
+    const show = window.scrollY > 400;
+    backToTopBtn.classList.toggle('show', show);
+  });
+  backToTopBtn.addEventListener('click', () => window.scrollTo({ top:0, behavior:'smooth' }));
+}
+
+// Partners logos slider
+if (window.Swiper){
+  new Swiper('.partners-swiper', { slidesPerView: 2, spaceBetween: 24, loop: true, autoplay: { delay: 1800 }, breakpoints: { 576:{slidesPerView:3}, 768:{slidesPerView:4}, 992:{slidesPerView:5} } });
+}

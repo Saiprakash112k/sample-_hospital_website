@@ -75,3 +75,26 @@
 
 /* Accessibility focus ring upgrade */
 :focus-visible{ outline: 3px solid var(--brand-accent); outline-offset: 2px; }
+
+/* Topbar */
+.topbar{ background: var(--brand-900); }
+.text-brand{ color: var(--brand-700); }
+
+/* Section heading style similar to the reference */
+.section-title{ font-weight: 800; color: var(--brand-950); }
+.section-title + p{ max-width: 720px; margin-left: auto; margin-right: auto; }
+
+/* Back to top */
+.back-to-top{
+  position: fixed; right: 1rem; bottom: 1rem; z-index: 1050;
+  width: 44px; height: 44px; border-radius: 999px;
+  display: grid; place-items: center; border: none;
+  background: var(--brand-700); color: #fff; box-shadow: 0 10px 20px rgba(0,0,0,.2);
+  opacity: 0; pointer-events: none; transform: translateY(8px);
+  transition: all .25s ease;
+}
+.back-to-top.show{ opacity: 1; pointer-events: auto; transform: translateY(0); }
+
+/* Swiper logos */
+.partners-swiper img{ filter: grayscale(1); opacity:.8; height:40px; width:auto; }
+.partners-swiper img:hover{ filter:none; opacity:1; }
